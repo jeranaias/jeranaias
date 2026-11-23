@@ -8,7 +8,6 @@ Former Marine Corps signals-intelligence team chief and Arabic instructor. M.S. 
 
 | Project | What it is | Proof point |
 | --- | --- | --- |
-| [alchemist](https://github.com/thornveil-ai/alchemist) | C-to-Rust translation on a local LLM. Every function is run against the compiled C original; disagree on one byte and it doesn't ship. | zlib round-trips byte-exact · 667 commits |
 | [signet](https://github.com/thornveil-ai/signet) | Policy gate that checks every action an LLM agent proposes before it runs | Apache-2.0, on [PyPI](https://pypi.org/project/signet-sign/) |
 | [attnroute](https://github.com/jeranaias/attnroute) | Context routing for Claude Code — the right files in the prompt, per turn | MIT · 30 stars |
 | [SPIRE](https://github.com/jeranaias/spire) | Contested-logistics operating system for the USMC. Offline, role-shaped views. | [Live demo](https://spire-mdm.fly.dev) · 517 commits |
@@ -18,7 +17,7 @@ Former Marine Corps signals-intelligence team chief and Arabic instructor. M.S. 
 | [defense-trackers](https://defense-trackers.github.io) | Open defense-innovation datasets, hash-chained and reproducible | Live site |
 | [Naval Letter Generator](https://github.com/jeranaias/navalletterformat) | SECNAV M-5216.5 correspondence, offline on NMCI | The original behind [DonDocs](https://github.com/marinecoders/dondocs), now used across Marine Corps commands |
 
-**Private, available to discuss:** an autonomy stack for uncrewed surface vessels, built by seven coordinated Claude Code agent teams (1,300+ merged pull requests), and a governed red-team agent.
+**Private, available to discuss:** **alchemist** (C-to-Rust translation on a local LLM where every function is verified against the compiled C original — disagree on one byte and it doesn't ship; zlib round-trips byte-exact, 667 commits), an autonomy stack for uncrewed surface vessels built by seven coordinated Claude Code agent teams (1,300+ merged pull requests), and a governed red-team agent.
 
 Python · Go · Rust · TypeScript · PyTorch · Claude Code
 
