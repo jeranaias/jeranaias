@@ -19,6 +19,8 @@ Former Marine Corps signals-intelligence team chief and Arabic instructor. M.S. 
 
 **Private, available to discuss:** **alchemist** (C-to-Rust translation on a local LLM where every function is verified against the compiled C original — disagree on one byte and it doesn't ship; zlib round-trips byte-exact, 667 commits), an autonomy stack for uncrewed surface vessels built by seven coordinated Claude Code agent teams (1,300+ merged pull requests), and a governed red-team agent.
 
-Python · Go · Rust · TypeScript · PyTorch · Claude Code
+**Seeing a PR from me?** I run local multi-model code verification and Docker Red/Blue test pipelines on my own GPU, then manually review, reproduce with a test, and verify every fix locally before opening a pull request. Security-sensitive issues are routed to private advisories rather than public PRs.
 
-[LinkedIn](https://www.linkedin.com/in/jessemorgan-ai)
+`Python` · `Go` · `Rust` · `TypeScript` · `Docker` · `PyTorch` · `Local vLLM` · `Claude Code`
+
+**Reach me:** [LinkedIn](https://www.linkedin.com/in/jessemorgan-ai) · [jeranaias@gmail.com](mailto:jeranaias@gmail.com)
