@@ -13,6 +13,7 @@ Former Marine Corps signals-intelligence team chief and Arabic instructor. M.S. 
 | [tessera](https://github.com/jeranaias/tessera) | Domain-agnostic conformance gate (OPA/Rego + SysMLv2/XMI) emitting Ed25519-signed, hash-chained receipts | Apache-2.0 · Go + Python adapters |
 | [attnroute](https://github.com/jeranaias/attnroute) | Context routing for Claude Code — the right files in the prompt, per turn | MIT · 29 stars · PEP 562 profiled |
 | [signet](https://github.com/thornveil-ai/signet) | Policy gate that checks every action an LLM agent proposes before it runs | Apache-2.0 · on [PyPI](https://pypi.org/project/signet-sign/) |
+| [auspex](https://github.com/jeranaias/auspex) | Signet-gated, scope-as-code AI red team platform in Go (13 checks, 22 bounded wrappers, RFC 3161 audit) | AGPL-3.0 / Commercial · 17 Go packages |
 | [SPIRE](https://github.com/jeranaias/spire) | Contested-logistics operating system for the USMC. Offline, role-shaped views. | [Live demo](https://spire-mdm.fly.dev) · 517 commits |
 | [SchoolCircle](https://github.com/groundworklms/SchoolCircleLMS) | Grounded, offline LMS: every answer cites the manual or refuses | [Live app](https://schoolcircle.tannerwhite.net) · 249 of 349 commits |
 | [harakat](https://github.com/jeranaias/harakat) | Arabic diacritization | 2.29% DER in 6.7 MB · 62x smaller than SOTA |
