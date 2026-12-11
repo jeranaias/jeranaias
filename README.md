@@ -22,7 +22,7 @@ Former Marine Corps signals-intelligence team chief and Arabic instructor. M.S. 
 
 **Private, available to discuss:** **alchemist** (C-to-Rust translation on a local LLM where every function is verified against the compiled C original — disagree on one byte and it doesn't ship; zlib round-trips byte-exact, 667 commits), an autonomy stack for uncrewed surface vessels built by seven coordinated Claude Code agent teams (1,300+ merged pull requests), and a governed red-team agent.
 
-**Seeing a PR from me?** I run local multi-model code verification and Docker Red/Blue test pipelines on my own GPU, then manually review, reproduce with a test, and verify every fix locally before opening a pull request. Security-sensitive issues are routed to private advisories rather than public PRs.
+**Seeing a PR from me?** I use local static analysis and multi-model triage to surface candidate bugs, reproduce with a test where feasible, and welcome maintainer feedback or quick closes if a guard is redundant. Security-sensitive issues are routed to private advisories rather than public PRs.
 
 `Python` · `Go` · `Rust` · `TypeScript` · `Docker` · `PyTorch` · `Local vLLM` · `Claude Code`
 
