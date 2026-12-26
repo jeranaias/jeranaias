@@ -27,7 +27,7 @@
 
 | Project | What it does | Measured receipt |
 | :--- | :--- | :--- |
-| [**attnroute**](https://github.com/jeranaias/attnroute) | Context routing &amp; compaction hooks for AI coding agents (MIT) | **99.0%** mean token reduction · **976** tests · **29★** |
+| [**attnroute**](https://github.com/jeranaias/attnroute) | Context routing, output capping &amp; compaction handbacks for AI coding agents (MIT) | **957** tests (`v1.2.1`) · **37 ms** p95 hook · **714**-tok median handback · **29★** |
 | [**alchemist**](https://github.com/thornveil-ai/alchemist) | Algorithm-aware C-to-Rust translator on local LLMs with 5 hard gates (Apache-2.0) | `zlib` trial: **23,139 → 2,512 LOC** · **0** `unsafe` · Adler-32 bit-exact over 30K+ inputs |
 | [**signet**](https://github.com/thornveil-ai/signet) | Fail-closed capability gate &amp; tamper-evident receipts for LLM agents (Apache-2.0 · [PyPI](https://pypi.org/project/signet-sign/)) | **3.2 ms** p50 overhead · **2,022** tests · Ed25519 + RFC 3161 |
 | [**rigrun**](https://github.com/thornveil-ai/rigrun) | Local-first desktop AI assistant with `--network none` sandboxes (AGPL-3.0 · [Site](https://thornveil-ai.github.io/rigrun/)) | **74** Go packages · **25.9 MiB** server binary · HMAC audit log |
