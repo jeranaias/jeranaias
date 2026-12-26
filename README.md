@@ -1,30 +1,64 @@
-### Jesse Morgan
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jeranaias/jeranaias/main/assets/jeranaias-header.png" alt="Jesse Morgan — Tactile AI and Systems" width="100%" />
+</p>
 
-AI engineer. I build software by running teams of AI coding agents — and most of my effort goes into the part that makes that trustworthy: gates, tests, and proofs that what the agents built is actually correct.
+<h3 align="center">Jesse Morgan · Tactile AI & Systems</h3>
 
-Former Marine Corps signals-intelligence team chief and Arabic instructor. M.S. Computer Science in progress at Georgia Tech.
+<p align="center">
+  Small, fast, verifiable software &amp; simulations built from scratch.<br/>
+  <sub>Former Marine Corps SIGINT team chief &amp; Arabic instructor · M.S. CS in progress, Georgia Tech</sub>
+</p>
 
-**Verified output, not vibes**
+<p align="center">
+  <a href="https://thornveil-ai.github.io/datum/"><strong>Try Datum Live</strong></a> ·
+  <a href="https://thornveil-ai.github.io/opentraveler/"><strong>OpenTraveler</strong></a> ·
+  <a href="https://thornveil-ai.github.io/rigrun/"><strong>RigRun</strong></a> ·
+  <a href="https://spire-mdm.fly.dev"><strong>SPIRE</strong></a> ·
+  <a href="https://www.instagram.com/jeranaias/"><strong>Instagram</strong></a> ·
+  <a href="https://x.com/jeranaias"><strong>X</strong></a> ·
+  <a href="https://www.linkedin.com/in/jessemorgan-ai"><strong>LinkedIn</strong></a>
+</p>
 
-| Project | What it is | Proof point |
-| --- | --- | --- |
-| [datum](https://github.com/jeranaias/datum) | Hardware design provenance: tracks inputs, staleness, verification evidence, and human-gated releases | Apache-2.0 · [Live demo](https://jeranaias.github.io/datum/demo/) · CI + measured status |
-| [opentraveler](https://github.com/jeranaias/opentraveler) | STEP-to-ERP manufacturing routing, ballooned 2D drawings, and inspection release gates | Apache-2.0 · [Live demo](https://jeranaias.github.io/opentraveler/demo/) · SHA-256 sign-off |
-| [tessera](https://github.com/jeranaias/tessera) | Domain-agnostic conformance gate (OPA/Rego + SysMLv2/XMI) emitting Ed25519-signed, hash-chained receipts | Apache-2.0 · Go + Python adapters |
-| [attnroute](https://github.com/jeranaias/attnroute) | Context routing for Claude Code — the right files in the prompt, per turn | MIT · 29 stars · PEP 562 profiled |
-| [signet](https://github.com/thornveil-ai/signet) | Policy gate that checks every action an LLM agent proposes before it runs | Apache-2.0 · on [PyPI](https://pypi.org/project/signet-sign/) |
-| [auspex](https://github.com/jeranaias/auspex) | Signet-gated, scope-as-code AI red team platform in Go (13 checks, 22 bounded wrappers, RFC 3161 audit) | AGPL-3.0 / Commercial · 17 Go packages |
-| [SPIRE](https://github.com/jeranaias/spire) | Contested-logistics operating system for the USMC. Offline, role-shaped views. | [Live demo](https://spire-mdm.fly.dev) · 517 commits |
-| [SchoolCircle](https://github.com/groundworklms/SchoolCircleLMS) | Grounded, offline LMS: every answer cites the manual or refuses | [Live app](https://schoolcircle.tannerwhite.net) · 249 of 349 commits |
-| [harakat](https://github.com/jeranaias/harakat) | Arabic diacritization | 2.29% DER in 6.7 MB · 62x smaller than SOTA |
-| [nahawi](https://github.com/jeranaias/nahawi) | Arabic grammatical error correction | 78.84% F0.5 on QALB-2014 · 124M params |
-| [defense-trackers](https://defense-trackers.github.io) | Open defense-innovation datasets, hash-chained and reproducible | Live site |
-| [Naval Letter Generator](https://github.com/jeranaias/navalletterformat) | SECNAV M-5216.5 correspondence, offline on NMCI | The original behind [DonDocs](https://github.com/marinecoders/dondocs), now used across Marine Corps commands |
+---
 
-**Private, available to discuss:** **alchemist** (C-to-Rust translation on a local LLM where every function is verified against the compiled C original — disagree on one byte and it doesn't ship; zlib round-trips byte-exact, 667 commits), an autonomy stack for uncrewed surface vessels built by seven coordinated Claude Code agent teams (1,300+ merged pull requests), and a governed red-team agent.
+### Featured Open Source
 
-**Seeing a PR from me?** I use local static analysis and multi-model triage to surface candidate bugs, reproduce with a test where feasible, and welcome maintainer feedback or quick closes if a guard is redundant. Security-sensitive issues are routed to private advisories rather than public PRs.
+> *Built for phone browsers and technical due diligence alike — every number below is measured, not claimed.*
 
-`Python` · `Go` · `Rust` · `TypeScript` · `Docker` · `PyTorch` · `Local vLLM` · `Claude Code`
+| Project | What it does | Measured receipt |
+| :--- | :--- | :--- |
+| [**attnroute**](https://github.com/jeranaias/attnroute) | Context routing &amp; compaction hooks for AI coding agents (MIT) | **99.0%** mean token reduction · **976** tests · **29★** |
+| [**alchemist**](https://github.com/thornveil-ai/alchemist) | Algorithm-aware C-to-Rust translator on local LLMs with 5 hard gates (Apache-2.0) | `zlib` trial: **23,139 → 2,512 LOC** · **0** `unsafe` · Adler-32 bit-exact over 30K+ inputs |
+| [**signet**](https://github.com/thornveil-ai/signet) | Fail-closed capability gate &amp; tamper-evident receipts for LLM agents (Apache-2.0 · [PyPI](https://pypi.org/project/signet-sign/)) | **3.2 ms** p50 overhead · **2,022** tests · Ed25519 + RFC 3161 |
+| [**rigrun**](https://github.com/thornveil-ai/rigrun) | Local-first desktop AI assistant with `--network none` sandboxes (AGPL-3.0 · [Site](https://thornveil-ai.github.io/rigrun/)) | **74** Go packages · **25.9 MiB** server binary · HMAC audit log |
+| [**datum**](https://github.com/thornveil-ai/datum) | Hardware design provenance, staleness tracking &amp; release gates (Apache-2.0 · [Demo](https://thornveil-ai.github.io/datum/)) | Live interactive browser demo · input-to-evidence graph |
+| [**opentraveler**](https://github.com/thornveil-ai/opentraveler) | STEP-to-ERP manufacturing routing &amp; ballooned 2D drawings (Apache-2.0 · [Demo](https://thornveil-ai.github.io/opentraveler/)) | SHA-256 signed inspection release gates |
 
-**Reach me:** [LinkedIn](https://www.linkedin.com/in/jessemorgan-ai) · [jeranaias@gmail.com](mailto:jeranaias@gmail.com)
+### Also Shipping
+
+- [**verano**](https://github.com/thornveil-ai/verano) — Verified C-to-Rust ports with differential byte-identity receipts *(Apache-2.0)*
+- [**tessera**](https://github.com/jeranaias/tessera) — Domain-agnostic conformance gate (OPA/Rego + SysMLv2) with Ed25519 receipts *(Apache-2.0)*
+- [**mycelium**](https://github.com/thornveil-ai/mycelium) — Distributed AI mesh for substitute-on-failure inference across heterogeneous nodes
+- [**harakat**](https://github.com/jeranaias/harakat) — Arabic diacritization: **2.29% DER** &amp; **99.997%** Quran accuracy in **6.7 MB** *(62× smaller than SOTA)*
+- [**nahawi**](https://github.com/jeranaias/nahawi) — Arabic grammatical error correction: **78.84% F0.5** on QALB-2014 *(124M params)*
+- [**SPIRE**](https://github.com/jeranaias/spire) — Offline-first contested-logistics OS *([Live demo](https://spire-mdm.fly.dev) · 517 commits)*
+- [**SchoolCircle**](https://github.com/groundworklms/SchoolCircleLMS) — Grounded, offline LMS where every answer cites the manual or refuses *([Live app](https://schoolcircle.tannerwhite.net))*
+- [**Naval Letter Generator**](https://github.com/jeranaias/navalletterformat) — Offline SECNAV M-5216.5 correspondence *(origin behind [DonDocs](https://github.com/marinecoders/dondocs))*
+
+### In the Workshop *(Previewing on [@jeranaias](https://www.instagram.com/jeranaias/))*
+
+- **StickyFold** *(releasing soon, MIT)* — Origami desktop AI companion in pure Rust + Tauri: **3.51 MiB** installer, **0.54 s** cold launch, **31 MiB** Rust root working set, hollow-wire click-through, and a localhost MCP bridge.
+- **Ordo Subterra** — Zero-build browser *Lasius niger* colony simulation on a true `86,400 s/day` clock with mass-conserving voxel digging, 2D cutaway glass nest, and WebGL 3D meadow.
+- **Hearer** — Procedural GLSL wave-field shader rendered headlessly frame by frame and scored with CC0 chamber instruments (`48 kHz / 24-bit`).
+- **Local Multi-Model Swarms** — Self-hosted vLLM worker pools with prefix caching, caller-hydrated skeptic triage, and hash-chained execution receipts.
+
+---
+
+<p align="center">
+  <sub><code>Rust</code> · <code>Go</code> · <code>Python</code> · <code>TypeScript</code> · <code>WebGL / GLSL</code> · <code>Tauri</code> · <code>Local vLLM</code> · <code>Docker</code></sub>
+</p>
+
+<p align="center">
+  <sub><strong>Seeing a PR from me?</strong> I pair local static analysis with multi-model triage and reproducible tests — quick closes are always welcome if a guard is redundant. Security issues go through private advisories.<br/>
+  <strong>Contact:</strong> <a href="https://www.linkedin.com/in/jessemorgan-ai">LinkedIn</a> · <a href="mailto:jeranaias@gmail.com">jeranaias@gmail.com</a></sub>
+</p>
