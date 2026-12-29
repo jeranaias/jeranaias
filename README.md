@@ -39,7 +39,7 @@
 - [**verano**](https://github.com/thornveil-ai/verano) — Verified C-to-Rust ports with differential byte-identity receipts *(Apache-2.0)*
 - [**tessera**](https://github.com/jeranaias/tessera) — Domain-agnostic conformance gate (OPA/Rego + SysMLv2) with Ed25519 receipts *(Apache-2.0)*
 - [**mycelium**](https://github.com/thornveil-ai/mycelium) — Distributed AI mesh for substitute-on-failure inference across heterogeneous nodes
-- [**harakat**](https://github.com/jeranaias/harakat) — Arabic diacritization: **2.29% DER** &amp; **99.997%** Quran accuracy in **6.7 MB** *(62× smaller than SOTA)*
+- [**harakat**](https://github.com/jeranaias/harakat) — Writes the vowel marks into Arabic text: a **2.5 MB** model that runs in your browser, **5.1%** of words wrong on new 2026 text against **9.0%** for the 4.9 MB rawi-ensemble; Quran quotations are written from Tanzil's verified text *([Live demo](https://jeranaias.github.io/harakat/))*
 - [**nahawi**](https://github.com/jeranaias/nahawi) — Arabic grammatical error correction: **78.84% F0.5** on QALB-2014 *(124M params)*
 - [**SPIRE**](https://github.com/jeranaias/spire) — Offline-first contested-logistics OS *([Live demo](https://spire-mdm.fly.dev) · 517 commits)*
 - [**SchoolCircle**](https://github.com/groundworklms/SchoolCircleLMS) — Grounded, offline LMS where every answer cites the manual or refuses *([Live app](https://schoolcircle.tannerwhite.net))*
