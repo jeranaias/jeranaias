@@ -1,64 +1,63 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jeranaias/jeranaias/main/assets/jeranaias-header.png" alt="Jesse Morgan — Tactile AI and Systems" width="100%" />
-</p>
-
-<h3 align="center">Jesse Morgan · Tactile AI & Systems</h3>
-
-<p align="center">
-  Small, fast, verifiable software &amp; simulations built from scratch.<br/>
-  <sub>Former Marine Corps SIGINT team chief &amp; Arabic instructor · M.S. CS in progress, Georgia Tech</sub>
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/header-phone.webp">
+    <img src="assets/header.webp" width="100%" alt="Jesse Morgan. I run teams of AI coding agents and build the gates that prove their work is correct. Former Marine SIGINT team chief and Arabic instructor. Shown: Harakat, StickyFold, Mutawazin, OpenTraveler and RigRun.">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://thornveil-ai.github.io/datum/"><strong>Try Datum Live</strong></a> ·
-  <a href="https://thornveil-ai.github.io/opentraveler/"><strong>OpenTraveler</strong></a> ·
-  <a href="https://thornveil-ai.github.io/rigrun/"><strong>RigRun</strong></a> ·
-  <a href="https://spire-mdm.fly.dev"><strong>SPIRE</strong></a> ·
-  <a href="https://www.instagram.com/jeranaias/"><strong>Instagram</strong></a> ·
-  <a href="https://x.com/jeranaias"><strong>X</strong></a> ·
-  <a href="https://www.linkedin.com/in/jessemorgan-ai"><strong>LinkedIn</strong></a>
+  <b>Try it live:</b>
+  <a href="https://jeranaias.github.io/harakat/">Harakat</a> ·
+  <a href="https://jeranaias.github.io/mutawazin/">Mutawazin</a> ·
+  <a href="https://thornveil-ai.github.io/datum/">Datum</a> ·
+  <a href="https://thornveil-ai.github.io/opentraveler/">OpenTraveler</a> ·
+  <a href="https://thornveil-ai.github.io/rigrun/">RigRun</a><br>
+  <b>Find me:</b>
+  <a href="https://www.linkedin.com/in/jessemorgan-ai">LinkedIn</a> ·
+  <a href="https://x.com/jeranaias">X</a> ·
+  <a href="https://www.instagram.com/jeranaias/">Instagram</a><br>
+  <sub>M.S. in Computer Science in progress, Georgia Tech</sub>
 </p>
 
----
+## Featured open source
 
-### Featured Open Source
+Every number here was measured, and its link shows how.
 
-> *Built for phone browsers and technical due diligence alike — every number below is measured, not claimed.*
+| Project | What it does, and what was measured |
+| :--- | :--- |
+| [**Harakat**](https://github.com/jeranaias/harakat) | Writes the vowel marks into Arabic text, in your browser. [Try it](https://jeranaias.github.io/harakat/).<br>**2.52 MB, 3.8%** of words wrong on new 2026 text: [the fewest of 26 systems](https://github.com/jeranaias/harakat/blob/main/SCOREBOARD.md), which go up to 1.6 GB. Harakat mini, **1.15 MB**, gets 4.1% and is the smallest of them all. |
+| [**Mutawazin**](https://github.com/jeranaias/mutawazin) | Teaches you to touch-type Arabic, with every vowel mark. [Try it](https://jeranaias.github.io/mutawazin/).<br>The layout, by [@orchard0](https://github.com/orchard0), gives each hand [half the work](https://github.com/jeranaias/mutawazin#the-layout). The standard one splits it 40 to 60. |
+| [**attnroute**](https://github.com/jeranaias/attnroute) | Gives AI coding agents the right context, caps oversized output and carries decisions across compactions.<br>**28 ms** median per hook and 118 ms at p95, over [144,802 live calls](https://github.com/jeranaias/attnroute/blob/master/docs/PRODUCTION_TELEMETRY.md). |
+| [**RigRun**](https://github.com/thornveil-ai/rigrun) | A desktop AI assistant that runs on your own hardware, with no account. [Site](https://thornveil-ai.github.io/rigrun/).<br>Its server is one file of [**26 MiB**](https://github.com/thornveil-ai/rigrun/releases/latest), and its audit log shows tampering. Public beta. |
+| [**OpenTraveler**](https://github.com/thornveil-ai/opentraveler) | Turns CAD files into routings, ballooned drawings and inspection sheets for the shop floor. [Demo](https://thornveil-ai.github.io/opentraveler/).<br>An engineer signs each release over the SHA-256 hash of its content. |
+| [**Datum**](https://github.com/thornveil-ai/datum) | Tracks where every number of a hardware design comes from, and flags what went stale.<br>The [demo](https://thornveil-ai.github.io/datum/demo/) runs entirely in your browser. |
+| [**Signet**](https://github.com/thornveil-ai/signet) | A fail-closed gate for what AI agents may do, with signed receipts. [PyPI](https://pypi.org/project/signet-sign/).<br>**3.2 ms** [median overhead](https://github.com/thornveil-ai/signet#readme), and [**1,783** tests](https://github.com/thornveil-ai/signet/actions/workflows/ci.yml) on every push. |
+| [**Alchemist**](https://github.com/thornveil-ai/alchemist) | Translates C into safe Rust with a local model, and refuses what it cannot prove identical.<br>[zlib](https://github.com/thornveil-ai/alchemist/blob/main/docs/zlib_case_study.md), compressor and decompressor: **byte-identical** to the C original, with no `unsafe`. |
 
-| Project | What it does | Measured receipt |
-| :--- | :--- | :--- |
-| [**attnroute**](https://github.com/jeranaias/attnroute) | Context routing, output capping &amp; compaction handbacks for AI coding agents (MIT) | **957** tests (`v1.2.1`) · **37 ms** p95 hook · **714**-tok median handback · **29★** |
-| [**alchemist**](https://github.com/thornveil-ai/alchemist) | Algorithm-aware C-to-Rust translator on local LLMs with 5 hard gates (Apache-2.0) | `zlib` trial: **23,139 → 2,512 LOC** · **0** `unsafe` · Adler-32 bit-exact over 30K+ inputs |
-| [**signet**](https://github.com/thornveil-ai/signet) | Fail-closed capability gate &amp; tamper-evident receipts for LLM agents (Apache-2.0 · [PyPI](https://pypi.org/project/signet-sign/)) | **3.2 ms** p50 overhead · **2,022** tests · Ed25519 + RFC 3161 |
-| [**rigrun**](https://github.com/thornveil-ai/rigrun) | Local-first desktop AI assistant with `--network none` sandboxes (AGPL-3.0 · [Site](https://thornveil-ai.github.io/rigrun/)) | **74** Go packages · **25.9 MiB** server binary · HMAC audit log |
-| [**datum**](https://github.com/thornveil-ai/datum) | Hardware design provenance, staleness tracking &amp; release gates (Apache-2.0 · [Demo](https://thornveil-ai.github.io/datum/)) | Live interactive browser demo · input-to-evidence graph |
-| [**opentraveler**](https://github.com/thornveil-ai/opentraveler) | STEP-to-ERP manufacturing routing &amp; ballooned 2D drawings (Apache-2.0 · [Demo](https://thornveil-ai.github.io/opentraveler/)) | SHA-256 signed inspection release gates |
+## Also shipping
 
-### Also Shipping
+- [**Nahawi**](https://github.com/jeranaias/nahawi): Arabic grammar correction. v1 is a research prototype; v2, meant to run in the browser beside Harakat, is in progress.
+- [**Verano**](https://github.com/thornveil-ai/verano): C code ported to Rust, each port with a receipt that it behaves byte for byte like the original.
+- [**Tessera**](https://github.com/jeranaias/tessera): a conformance gate that checks a system design against a rule pack and signs the result.
+- [**Mycelium**](https://github.com/thornveil-ai/mycelium): AI inference across a mesh of different machines, which goes on when one of them fails.
+- [**SPIRE**](https://github.com/jeranaias/spire): logistics software designed for the Marine Corps, which keeps working without a network.
+- [**SchoolCircle**](https://github.com/groundworklms/SchoolCircleLMS): an offline learning platform where every answer cites the manual or refuses.
+- [**Naval Letter Generator**](https://github.com/jeranaias/navalletterformat): SECNAV M-5216.5 letters in the browser. It lives on in [DonDocs](https://github.com/marinecoders/dondocs).
 
-- [**verano**](https://github.com/thornveil-ai/verano) — Verified C-to-Rust ports with differential byte-identity receipts *(Apache-2.0)*
-- [**tessera**](https://github.com/jeranaias/tessera) — Domain-agnostic conformance gate (OPA/Rego + SysMLv2) with Ed25519 receipts *(Apache-2.0)*
-- [**mycelium**](https://github.com/thornveil-ai/mycelium) — Distributed AI mesh for substitute-on-failure inference across heterogeneous nodes
-- [**harakat**](https://github.com/jeranaias/harakat) — Writes the vowel marks into Arabic text: a **2.5 MB** model that runs in your browser, **4.3%** of words wrong on new 2026 text against **9.0%** for the 4.9 MB rawi-ensemble; Quran quotations are written from Tanzil's verified text *([Live demo](https://jeranaias.github.io/harakat/))*
-- [**nahawi**](https://github.com/jeranaias/nahawi) — Arabic grammatical error correction. v1 is a 124M-parameter research prototype, never scored with the standard QALB-2014 scorer; v2, meant to run in the browser beside Harakat, is in progress
-- [**SPIRE**](https://github.com/jeranaias/spire) — Offline-first contested-logistics OS *([Live demo](https://spire-mdm.fly.dev) · 517 commits)*
-- [**SchoolCircle**](https://github.com/groundworklms/SchoolCircleLMS) — Grounded, offline LMS where every answer cites the manual or refuses *([Live app](https://schoolcircle.tannerwhite.net))*
-- [**Naval Letter Generator**](https://github.com/jeranaias/navalletterformat) — Offline SECNAV M-5216.5 correspondence *(origin behind [DonDocs](https://github.com/marinecoders/dondocs))*
+## In the workshop
 
-### In the Workshop *(Previewing on [@jeranaias](https://www.instagram.com/jeranaias/))*
+Previews are on [Instagram](https://www.instagram.com/jeranaias/).
 
-- **StickyFold** *(releasing soon, MIT)* — Origami desktop AI companion in pure Rust + Tauri: **3.51 MiB** installer, **0.54 s** cold launch, **31 MiB** Rust root working set, hollow-wire click-through, and a localhost MCP bridge.
-- **Ordo Subterra** — Zero-build browser *Lasius niger* colony simulation on a true `86,400 s/day` clock with mass-conserving voxel digging, 2D cutaway glass nest, and WebGL 3D meadow.
-- **Hearer** — Procedural GLSL wave-field shader rendered headlessly frame by frame and scored with CC0 chamber instruments (`48 kHz / 24-bit`).
-- **Local Multi-Model Swarms** — Self-hosted vLLM worker pools with prefix caching, caller-hydrated skeptic triage, and hash-chained execution receipts.
-
----
+- **StickyFold**: a helper made of folded paper who lives on your Windows desktop. Say it or type it, and he moves windows, finds files, reads things out and passes messages to your coding chats. A prototype for now; free when he's ready.
+- **Ordo Subterra**: a colony of black garden ants on a real-time clock, for the phone.
+- **Hearer**: a wave field drawn by a shader, frame by frame, and scored with CC0 chamber instruments.
+- **Local model swarms**: self-hosted models that read whole codebases, and a second round of them that tries to refute every finding.
 
 <p align="center">
-  <sub><code>Rust</code> · <code>Go</code> · <code>Python</code> · <code>TypeScript</code> · <code>WebGL / GLSL</code> · <code>Tauri</code> · <code>Local vLLM</code> · <code>Docker</code></sub>
+  <sub><code>Rust</code> · <code>Go</code> · <code>Python</code> · <code>TypeScript</code> · <code>WebGL / GLSL</code> · <code>Tauri</code> · <code>vLLM</code> · <code>Docker</code></sub>
 </p>
 
 <p align="center">
-  <sub><strong>Seeing a PR from me?</strong> I pair local static analysis with multi-model triage and reproducible tests — quick closes are always welcome if a guard is redundant. Security issues go through private advisories.<br/>
-  <strong>Contact:</strong> <a href="https://www.linkedin.com/in/jessemorgan-ai">LinkedIn</a> · <a href="mailto:jeranaias@gmail.com">jeranaias@gmail.com</a></sub>
+  <sub><b>Seeing a PR from me?</b> I pair static analysis with several models and reproducible tests. If a guard is redundant, just close it. Security issues go through private advisories.<br>
+  <b>Contact:</b> <a href="https://www.linkedin.com/in/jessemorgan-ai">LinkedIn</a> · <a href="mailto:jeranaias@gmail.com">jeranaias@gmail.com</a></sub>
 </p>
