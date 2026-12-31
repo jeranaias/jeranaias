@@ -41,7 +41,7 @@ Every number here was measured, and its link shows how.
 - [**Mycelium**](https://github.com/thornveil-ai/mycelium): AI inference across a mesh of different machines, which goes on when one of them fails.
 - [**SPIRE**](https://github.com/jeranaias/spire): logistics software designed for the Marine Corps, which keeps working without a network.
 - [**SchoolCircle**](https://github.com/groundworklms/SchoolCircleLMS): an offline learning platform where every answer cites the manual or refuses.
-- [**Naval Letter Generator**](https://github.com/jeranaias/navalletterformat): SECNAV M-5216.5 letters in the browser. It lives on in [DonDocs](https://github.com/marinecoders/dondocs).
+- **Naval Letter Generator**: SECNAV M-5216.5 letters in the browser. It lives on in [DonDocs](https://github.com/marinecoders/dondocs).
 
 ## In the workshop
 
