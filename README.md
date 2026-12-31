@@ -46,11 +46,8 @@ Every number here was measured, and its link shows how.
 
 ## In the workshop
 
-Previews are on [Instagram](https://www.instagram.com/jeranaias/).
-
 - **StickyFold**: a helper made of folded paper who lives on your Windows desktop. Say it or type it, and he moves windows, finds files, reads things out and passes messages to your coding chats. A prototype for now; free when he's ready.
 - **Ordo Subterra**: a colony of black garden ants on a real-time clock, for the phone.
-- **Hearer**: a wave field drawn by a shader, frame by frame, and scored with CC0 chamber instruments.
 - **Local model swarms**: self-hosted models that read whole codebases, and a second round of them that tries to refute every finding.
 
 <p align="center">
