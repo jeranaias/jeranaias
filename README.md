@@ -14,8 +14,7 @@
   <a href="https://thornveil-ai.github.io/rigrun/">RigRun</a><br>
   <b>Find me:</b>
   <a href="https://www.linkedin.com/in/jessemorgan-ai">LinkedIn</a> ·
-  <a href="https://x.com/jeranaias">X</a> ·
-  <a href="https://www.instagram.com/jeranaias/">Instagram</a><br>
+  <a href="https://x.com/jeranaias">X</a><br>
   <sub>M.S. in Computer Science in progress, Georgia Tech</sub>
 </p>
 
